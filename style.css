@@ -1,0 +1,70 @@
+body{
+    background-color: rgb(224, 223, 223);
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+    background-color: rgb(137, 137, 147);
+    
+    border: 6px solid rgb(83, 83, 83);
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+h1, h2{
+    color: white;
+    font-weight: bold;
+}
+header h1{
+    color: rgb(31, 31, 31);
+}
+main {
+    display: flex;
+    width: 90%;
+    margin: auto;
+    gap: 30px;
+    max-width: 1000px; 
+    padding-bottom: 50px;
+    align-items: flex-start;
+}
+.right{
+    position: sticky;
+    top: 200px;
+    padding-bottom: 20px;
+}
+section img{
+    width: 170px;
+    height: 220px;
+    display: block;
+    margin: auto;
+    border-radius: 5px
+}
+section{
+    background-color: white;
+    border: 2px solid gray;
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin-top: 20px;
+    padding: 0px;
+    margin-bottom: 2px;
+}
+section h2{
+    text-align: center;
+    padding: 25px 0px;
+    margin: 0;
+    display: block;
+    font-size: 25px;
+    background-color: rgb(97, 97, 110);
+    padding-top: 25px;
+    margin-top: 0%;
+}
+section li{
+    font-size: 20px;
+}
+footer{
+    text-align: center;
+    margin-bottom: 50px;
+}
